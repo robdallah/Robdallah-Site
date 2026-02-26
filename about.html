@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Robdallah Photography</title>
+    <meta
+      name="description"
+      content="Meet Robdallah, a luxury photographer creating timeless stories for weddings, portraits, and personal brands."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Robdallah Photography</a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="about.html">About</a></li>
+            <li><a href="contact.html">Inquire</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container section about-layout">
+      <section>
+        <p class="eyebrow">About Me</p>
+        <h1>Hi, I'm Robdallah</h1>
+        <p class="lead dark">
+          I'm a photographer focused on creating images that feel elegant,
+          emotional, and true to each client.
+        </p>
+        <p>
+          My approach is calm and collaborative. I focus on helping you feel
+          comfortable, then I shape light, composition, and movement to create
+          photographs that feel naturally cinematic.
+        </p>
+        <p>
+          Whether I'm documenting a wedding day, personal portrait session, or
+          branded content shoot, I care deeply about storytelling and detail.
+        </p>
+        <p>
+          This site is ready for your upcoming photos—once uploaded, the design
+          will instantly showcase your work with a luxury editorial feel.
+        </p>
+        <a class="button" href="contact.html">Let's Create Something Beautiful</a>
+      </section>
+
+      <aside class="profile-card" aria-label="Photographer details">
+        <div class="image-block profile-photo">Your Portrait Here</div>
+        <ul>
+          <li><strong>Based In:</strong> Your City</li>
+          <li><strong>Specialties:</strong> Weddings, Portraits, Editorial</li>
+          <li><strong>Travel:</strong> Available Worldwide</li>
+          <li><strong>Style:</strong> Timeless, Natural, Elevated</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Robdallah Photography</p>
+        <a href="contact.html">Now Booking 2026</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

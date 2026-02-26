@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inquire | Robdallah Photography</title>
+    <meta
+      name="description"
+      content="Reach out to inquire about availability, collections, and custom photography experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Robdallah Photography</a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="contact.html">Inquire</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container section contact-layout">
+      <section>
+        <p class="eyebrow">Inquire</p>
+        <h1>Let's plan your session</h1>
+        <p class="lead dark">
+          Share a few details and I'll get back to you with availability,
+          collection options, and next steps.
+        </p>
+        <p>
+          You can replace this form with your preferred booking tool later
+          (HoneyBook, Dubsado, etc.) while keeping the same polished design.
+        </p>
+      </section>
+
+      <form class="contact-form" action="#" method="post">
+        <label>
+          Full Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email Address
+          <input type="email" name="email" placeholder="you@email.com" required />
+        </label>
+        <label>
+          Session Type
+          <select name="sessionType" required>
+            <option value="" selected disabled>Select one</option>
+            <option>Wedding</option>
+            <option>Portrait</option>
+            <option>Engagement</option>
+            <option>Brand / Editorial</option>
+          </select>
+        </label>
+        <label>
+          Preferred Date
+          <input type="date" name="date" />
+        </label>
+        <label>
+          Tell me about your vision
+          <textarea name="message" rows="5" placeholder="Share your ideas, venue, style, and what matters most to you."></textarea>
+        </label>
+        <button type="submit" class="button">Send Inquiry</button>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Robdallah Photography</p>
+        <a href="contact.html">Now Booking 2026</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
