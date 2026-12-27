@@ -2,7 +2,7 @@
 const CONTACT = {
   email: 'rabdall2@gmail.com',   // shown on the page
   instagram: 'robdallahphoto',   // the link opens a chat with this account
-  key: '',                       // Web3Forms access key (web3forms.com): letters then send straight from the page
+  key: '39ecd78a-f80f-48d8-891c-47b6168ad944', // Web3Forms access key (web3forms.com): letters then send straight from the page
 };
 // ───────────────────────────────────────────────────────────────────────────
 {
