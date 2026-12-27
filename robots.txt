@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robdallah.com/sitemap.xml

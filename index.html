@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rob Abdallah, photographer</title>
+<meta name="description" content="Photographs by Rob Abdallah: people, places, food and music. Write to commission a shoot.">
+<meta property="og:title" content="Rob Abdallah, photographer">
+<meta property="og:description" content="Photographs by Rob Abdallah: people, places, food and music. Write to commission a shoot.">
+<meta property="og:url" content="https://robdallah.com/">
+<meta property="og:image" content="https://robdallah.com/img/moonset-midtown-skyline-s.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://robdallah.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a0f18">
+<link rel="preload" href="fonts/six-caps-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<a class="skip" href="#work">Skip to the photographs</a>
+<header class="top" id="top"><nav aria-label="Main"><a href="portfolio.html">Portfolio</a><a href="hello.html">Contact</a></nav></header>
+<main>
+  <div id="story">
+    <div class="stage">
+      <section class="scene" id="city">
+        <picture class="layer sky">
+          <source media="(max-aspect-ratio: 4/5)" srcset="img/moon-over-manhattan-vertical.webp">
+          <img src="img/moonset-midtown-skyline.webp" alt="A full moon over the Midtown skyline, seen across the East River" fetchpriority="high">
+        </picture>
+        <h1><span>Rob</span> <span>Abdallah</span></h1>
+        <picture class="layer front" aria-hidden="true">
+          <source media="(max-aspect-ratio: 4/5)" srcset="img/skyline-front-tall.webp">
+          <img src="img/skyline-front.webp" alt="">
+        </picture>
+        <canvas aria-hidden="true"></canvas>
+        <a class="onward" href="buildings.html">More like this</a>
+      </section>
+      <section class="scene lanterns" id="lanterns">
+        <div class="lamps">
+          <img class="dark" src="img/lantern-pavilion.webp" alt="A wooden stage hung with three rows of glowing white paper lanterns against a black sky">
+          <img class="row r3" src="img/lantern-pavilion.webp" alt="">
+          <img class="row r2" src="img/lantern-pavilion.webp" alt="">
+          <img class="row r1" src="img/lantern-pavilion.webp" alt="">
+          <img class="all" src="img/lantern-pavilion.webp" alt="">
+        </div>
+        <a class="onward" href="food.html">More like this</a>
+      </section>
+      <section class="scene lake" id="lake">
+        <img src="img/glass-lake-wide.webp" alt="Snowy peaks and a dark line of spruce across a glassy blue lake">
+        <canvas aria-hidden="true"></canvas>
+        <a href="hello.html"><h2><span>Contact</span></h2></a>
+        <a class="onward" href="outdoors.html">More like this</a>
+      </section>
+    </div>
+  </div>
+  <nav class="rows" id="work" aria-label="Photographs">
+    <ul>
+      <li><a href="engagements.html"><img src="img/couple-embrace-manhattan-bridge-s.webp" srcset="img/couple-embrace-manhattan-bridge-s.webp 1000w, img/couple-embrace-manhattan-bridge.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 33%"><span>Engagements</span></a></li>
+      <li><a href="portraits.html"><img src="img/graduate-blue-cap-smile-s.webp" srcset="img/graduate-blue-cap-smile-s.webp 1000w, img/graduate-blue-cap-smile.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 24%"><span>Portraits</span></a></li>
+      <li><a href="outdoors.html"><img src="img/canoe-yellow-pack-s.webp" srcset="img/canoe-yellow-pack-s.webp 1000w, img/canoe-yellow-pack.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 15%"><span>The outdoors</span></a></li>
+      <li><a href="hotels.html"><img src="img/grand-hotel-turquoise-lake-s.webp" srcset="img/grand-hotel-turquoise-lake-s.webp 1000w, img/grand-hotel-turquoise-lake.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 52%"><span>Lodges and hotels</span></a></li>
+      <li><a href="food.html"><img src="img/pizza-wood-fired-oven-s.webp" srcset="img/pizza-wood-fired-oven-s.webp 1000w, img/pizza-wood-fired-oven.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 50%"><span>Food</span></a></li>
+      <li><a href="music.html"><img src="img/singer-streaks-shutter-drag-s.webp" srcset="img/singer-streaks-shutter-drag-s.webp 667w, img/singer-streaks-shutter-drag.webp 1365w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 19%"><span>Music and events</span></a></li>
+      <li><a href="buildings.html"><img src="img/timber-balcony-grid-s.webp" srcset="img/timber-balcony-grid-s.webp 1000w, img/timber-balcony-grid.webp 2048w" sizes="100vw" alt="" loading="lazy" decoding="async" style="object-position: 50% 50%"><span>Buildings</span></a></li>
+    </ul>
+  </nav>
+</main>
+<footer class="foot"><p>© <span id="year">2026</span> Rob Abdallah</p></footer>
+<script src="gl.js"></script>
+<script src="city.js"></script>
+<script src="lake.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

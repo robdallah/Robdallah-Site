@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food | Rob Abdallah</title>
+<meta name="description" content="Food and restaurant photographs by Rob Abdallah. Write to plan a shoot.">
+<meta property="og:title" content="Food | Rob Abdallah">
+<meta property="og:description" content="Food and restaurant photographs by Rob Abdallah. Write to plan a shoot.">
+<meta property="og:url" content="https://robdallah.com/food.html">
+<meta property="og:image" content="https://robdallah.com/img/pizza-wood-fired-oven-s.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://robdallah.com/food.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#9e1f1a">
+<link rel="preload" href="fonts/six-caps-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="letter-page" style="--ground: #9e1f1a; --type: #ffe9cf">
+<a class="skip" href="#letter">Skip to the letter</a>
+<header class="top"><a href="index.html">Rob Abdallah</a><nav aria-label="Main"><a href="portfolio.html">Portfolio</a><a href="hello.html">Contact</a></nav></header>
+<main>
+  <div class="spread" data-ground="#9e1f1a">
+    <div class="photos">
+      <figure class="w lead">
+        <a class="ph" href="img/pizza-wood-fired-oven.webp" data-cap="In the oven"><img src="img/pizza-wood-fired-oven-s.webp" srcset="img/pizza-wood-fired-oven-s.webp 1000w, img/pizza-wood-fired-oven.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A margherita pizza on a metal peel inside a wood-fired oven, flames overhead" fetchpriority="high" decoding="async"></a>
+      </figure>
+      <figure class="h">
+        <a class="ph" href="img/ravioli-dark-wood.webp" data-cap="Ravioli"><img src="img/ravioli-dark-wood-s.webp" srcset="img/ravioli-dark-wood-s.webp 750w, img/ravioli-dark-wood.webp 1536w" sizes="(max-width: 860px) 88vw, 28vw" width="1536" height="2048" alt="Handmade ravioli on a dark wooden board beside a candle" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="h">
+        <a class="ph" href="img/izakaya-row.webp" data-cap="Tables outside"><img src="img/izakaya-row-s.webp" srcset="img/izakaya-row-s.webp 667w, img/izakaya-row.webp 1365w" sizes="(max-width: 860px) 88vw, 28vw" width="1365" height="2048" alt="Empty tables outside small bars at night under neon and lantern signs" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/pizza-on-peel-red-sign.webp" data-cap="White pizza"><img src="img/pizza-on-peel-red-sign-s.webp" srcset="img/pizza-on-peel-red-sign-s.webp 1000w, img/pizza-on-peel-red-sign.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A blistered white pizza held out on a peel in front of a black truck" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/pizza-maker-at-oven.webp" data-cap="At the oven"><img src="img/pizza-maker-at-oven-s.webp" srcset="img/pizza-maker-at-oven-s.webp 1000w, img/pizza-maker-at-oven.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A pizza maker in profile reaches a long peel into a domed oven" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/hands-stretching-dough.webp" data-cap="Stretching dough"><img src="img/hands-stretching-dough-s.webp" srcset="img/hands-stretching-dough-s.webp 1000w, img/hands-stretching-dough.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="Gloved hands stretch pizza dough on a floured steel counter" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/red-lanterns-vertical.webp" data-cap="Red lanterns"><img src="img/red-lanterns-vertical-s.webp" srcset="img/red-lanterns-vertical-s.webp 667w, img/red-lanterns-vertical.webp 1365w" sizes="(max-width: 860px) 88vw, 56vw" width="1365" height="2048" alt="Red paper lanterns glowing over a dark canal" loading="lazy" decoding="async"></a>
+      </figure>
+    </div>
+    <section class="letter" aria-label="Write to Rob">
+      <h1>Hi Rob,</h1>
+      <form id="letter" data-subject="Food photographs" data-ask="We cook, and we would like photographs of it">
+        <p>We cook, and we would like photographs of it, <input name="when" aria-label="When" placeholder="a quiet weekday" autocomplete="off">, <input name="where" aria-label="Where" placeholder="our kitchen" autocomplete="off">.</p>
+        <p><textarea name="more" rows="2" aria-label="Anything else" placeholder="What is on the menu, who is cooking, where the pictures will be used…"></textarea></p>
+        <div id="kept-line" hidden>
+          <p>These are the ones I like:</p>
+          <ul class="kept" id="kept"></ul>
+        </div>
+        <p>I am <input name="name" required aria-label="Your name" placeholder="your name" autocomplete="name">, and you can reach me at <input name="email" type="email" required aria-label="Your email" placeholder="your email" autocomplete="email">.</p>
+        <p class="trap" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></p>
+        <button class="send">Write the email</button>
+        <p id="form-status" role="status"></p>
+      </form>
+      <p class="direct" id="email-line" hidden></p>
+    </section>
+  </div>
+  <nav aria-label="More photographs">
+    <ul class="others">
+    <li><a href="engagements.html">Engagements</a></li>
+    <li><a href="portraits.html">Portraits</a></li>
+    <li><a href="outdoors.html">The outdoors</a></li>
+    <li><a href="hotels.html">Lodges and hotels</a></li>
+    <li><a href="music.html">Music and events</a></li>
+    <li><a href="buildings.html">Buildings</a></li>
+    </ul>
+  </nav>
+</main>
+<script src="write.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Rob Abdallah</title>
+<meta name="description" content="Write to photographer Rob Abdallah.">
+<meta property="og:title" content="Contact | Rob Abdallah">
+<meta property="og:description" content="Write to photographer Rob Abdallah.">
+<meta property="og:url" content="https://robdallah.com/hello.html">
+<meta property="og:image" content="https://robdallah.com/img/central-park-blue-hour-carriages-s.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://robdallah.com/hello.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0e1a30">
+<link rel="preload" href="fonts/six-caps-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="letter-page" style="--ground: #0e1a30; --type: #fbe3b8">
+<a class="skip" href="#letter">Skip to the letter</a>
+<header class="top"><a href="index.html">Rob Abdallah</a><nav aria-label="Main"><a href="portfolio.html">Portfolio</a><a href="hello.html" aria-current=page>Contact</a></nav></header>
+<main>
+  <div class="spread" data-ground="#0e1a30">
+    <div class="photos">
+      <figure class="w lead">
+        <a class="ph" href="img/central-park-blue-hour-carriages.webp" data-cap="Blue hour in the park"><img src="img/central-park-blue-hour-carriages-s.webp" srcset="img/central-park-blue-hour-carriages-s.webp 667w, img/central-park-blue-hour-carriages.webp 1365w" sizes="(max-width: 860px) 88vw, 56vw" width="1365" height="2048" alt="A slender lit tower above park trees, with horse carriages in warm lamplight" fetchpriority="high" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/three-sisters-alpenglow.webp" data-cap="Last light on the peaks"><img src="img/three-sisters-alpenglow-s.webp" srcset="img/three-sisters-alpenglow-s.webp 1000w, img/three-sisters-alpenglow.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1016" alt="Rocky summits lit orange under blue-grey cloud" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/lounge-back-to-back-laugh.webp" data-cap="Laughing in the lounge"><img src="img/lounge-back-to-back-laugh-s.webp" srcset="img/lounge-back-to-back-laugh-s.webp 1000w, img/lounge-back-to-back-laugh.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A couple on back-to-back leather seats, heads together, laughing" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/pizza-wood-fired-oven.webp" data-cap="In the oven"><img src="img/pizza-wood-fired-oven-s.webp" srcset="img/pizza-wood-fired-oven-s.webp 1000w, img/pizza-wood-fired-oven.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A margherita pizza on a metal peel inside a wood-fired oven, flames overhead" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/taxi-panning.webp" data-cap="Taxi"><img src="img/taxi-panning-s.webp" srcset="img/taxi-panning-s.webp 1000w, img/taxi-panning.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1151" alt="A yellow taxi sharp against a streaked street" loading="lazy" decoding="async"></a>
+      </figure>
+      <figure class="w">
+        <a class="ph" href="img/guitar-hands-stage-light.webp" data-cap="Hollow-body guitar"><img src="img/guitar-hands-stage-light-s.webp" srcset="img/guitar-hands-stage-light-s.webp 1000w, img/guitar-hands-stage-light.webp 2048w" sizes="(max-width: 860px) 88vw, 56vw" width="2048" height="1365" alt="A guitarist’s hands on a black hollow-body guitar in magenta light" loading="lazy" decoding="async"></a>
+      </figure>
+    </div>
+    <section class="letter" aria-label="Write to Rob">
+      <h1>Hi Rob,</h1>
+      <form id="letter" data-subject="Hello" data-ask="I have an idea for some photographs">
+        <p>I have an idea for some photographs, <input name="when" aria-label="When" placeholder="the date, if there is one" autocomplete="off">, <input name="where" aria-label="Where" placeholder="the place, if there is one" autocomplete="off">.</p>
+        <p><textarea name="more" rows="2" aria-label="Anything else" placeholder="Tell me about it…"></textarea></p>
+        <div id="kept-line" hidden>
+          <p>These are the ones I like:</p>
+          <ul class="kept" id="kept"></ul>
+        </div>
+        <p>I am <input name="name" required aria-label="Your name" placeholder="your name" autocomplete="name">, and you can reach me at <input name="email" type="email" required aria-label="Your email" placeholder="your email" autocomplete="email">.</p>
+        <p class="trap" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></p>
+        <button class="send">Write the email</button>
+        <p id="form-status" role="status"></p>
+      </form>
+      <p class="direct" id="email-line" hidden></p>
+    </section>
+  </div>
+  <nav aria-label="More photographs">
+    <ul class="others">
+    <li><a href="engagements.html">Engagements</a></li>
+    <li><a href="portraits.html">Portraits</a></li>
+    <li><a href="outdoors.html">The outdoors</a></li>
+    <li><a href="hotels.html">Lodges and hotels</a></li>
+    <li><a href="food.html">Food</a></li>
+    <li><a href="music.html">Music and events</a></li>
+    <li><a href="buildings.html">Buildings</a></li>
+    </ul>
+  </nav>
+</main>
+<script src="write.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>
