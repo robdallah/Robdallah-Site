@@ -1,7 +1,8 @@
 // ─── Where letters go ──────────────────────────────────────────────────────
 const CONTACT = {
-  email: 'rabdall2@gmail.com', // shown on the page; the button opens a ready-written email to it
-  endpoint: '',                // e.g. a Formspree or Basin URL: the letter then sends straight from the page
+  email: 'rabdall2@gmail.com',   // shown on the page
+  instagram: 'robdallahphoto',   // the link opens a chat with this account
+  key: '',                       // Web3Forms access key (web3forms.com): letters then send straight from the page
 };
 // ───────────────────────────────────────────────────────────────────────────
 {
@@ -21,10 +22,15 @@ const CONTACT = {
     const a = document.createElement('a');
     a.href = 'mailto:' + CONTACT.email;
     a.textContent = CONTACT.email;
-    line.append('Or write to ', a);
+    const ig = document.createElement('a');
+    ig.href = 'https://ig.me/m/' + CONTACT.instagram;
+    ig.target = '_blank';
+    ig.rel = 'noopener';
+    ig.textContent = 'message me on Instagram';
+    line.append('Or ', ig, ', or write to ', a, '.');
     line.hidden = false;
   }
-  if (CONTACT.endpoint) send.textContent = 'Send the letter';
+  if (CONTACT.key) send.textContent = 'Send the letter';
 
   // Photographs a visitor likes are tucked into the letter.
   const save = () => {
@@ -93,35 +99,7 @@ const CONTACT = {
     ].filter(Boolean).join('\n\n');
   };
 
-  send.addEventListener('click', () => form.classList.add('tried'));
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const d = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, v.trim()]));
-    if (d.website) return; // hidden field, only bots fill it in
-    const body = compose(d);
-    if (CONTACT.endpoint) {
-      send.disabled = true;
-      status.textContent = 'Sending…';
-      try {
-        const r = await fetch(CONTACT.endpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ name: d.name, email: d.email, subject: form.dataset.subject, message: body }),
-        });
-        if (!r.ok) throw new Error(r.status);
-        form.reset();
-        form.classList.remove('tried');
-        figures.forEach(f => keep(f, false));
-        try { sessionStorage.removeItem(KEY); } catch {}
-        status.textContent = `Sent. Thank you, ${d.name}.`;
-      } catch {
-        status.textContent = 'The letter did not go through. Your words are still here, so please try again.';
-      }
-      send.disabled = false;
-      return;
-    }
-    location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(form.dataset.subject)}&body=${encodeURIComponent(body)}`;
-    status.textContent = `Your email app should now open with the letter, ready to send. If it does not, copy it and send it to ${CONTACT.email}. `;
+  const copyButton = body => {
     const copy = document.createElement('button');
     copy.type = 'button';
     copy.className = 'copy';
@@ -129,7 +107,41 @@ const CONTACT = {
     copy.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(body); copy.textContent = 'Copied'; } catch { copy.textContent = 'Copying is blocked here'; }
     });
-    status.append(copy);
+    return copy;
+  };
+
+  send.addEventListener('click', () => form.classList.add('tried'));
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const d = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, v.trim()]));
+    if (d.website) return; // hidden field, only bots fill it in
+    const body = compose(d);
+    if (CONTACT.key) {
+      send.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const r = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ access_key: CONTACT.key, from_name: d.name, subject: `${form.dataset.subject}, from ${d.name}`, name: d.name, email: d.email, message: body }),
+          signal: AbortSignal.timeout(20000),
+        });
+        if (!(await r.json()).success) throw new Error(r.status);
+        form.reset();
+        form.classList.remove('tried');
+        figures.forEach(f => keep(f, false));
+        try { sessionStorage.removeItem(KEY); } catch {}
+        status.textContent = `Sent. Thank you, ${d.name}.`;
+      } catch {
+        status.textContent = `The letter did not go through. Your words are still here: try again, or copy it and send it to ${CONTACT.email}. `;
+        status.append(copyButton(body));
+      }
+      send.disabled = false;
+      return;
+    }
+    location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(form.dataset.subject)}&body=${encodeURIComponent(body)}`;
+    status.textContent = `Your email app should now open with the letter, ready to send. If it does not, copy it and send it to ${CONTACT.email}. `;
+    status.append(copyButton(body));
   });
 
   // The full-screen viewer can tuck a photograph into the letter too.

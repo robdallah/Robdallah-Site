@@ -36,11 +36,13 @@ keep that file. A push to `main` updates the site within a minute or two.
 
 ## Where letters go
 
-The top of `write.js` has two settings:
+The top of `write.js` has three settings:
 
-- `email`: shown on every page. The button opens the visitor's email app with the letter written.
-- `endpoint`: optional. Paste a form address (Formspree, Basin and similar) and letters are sent
-  straight from the page instead.
+- `email`: shown on every page.
+- `instagram`: the account the "message me on Instagram" link opens a chat with.
+- `key`: a Web3Forms access key (web3forms.com). With it, letters send straight from the page to the
+  inbox the key was made for. The key is meant to be public. Left empty, the button opens the
+  visitor's email app with the letter written instead.
 
 ## Changing photographs
 
