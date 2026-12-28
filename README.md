@@ -17,11 +17,11 @@ city and lake, and the still photographs show instead.)
 
 - `index.html`: the landing page. Scrolling takes the skyline from dusk to night, lights the
   lanterns, then brings morning to the lake. The rows below lead to the other pages.
-- `engagements`, `portraits`, `outdoors`, `hotels`, `food`, `music`, `buildings`
+- `engagements`, `portraits`, `street`, `hotels`, `food`, `music`, `buildings`
   and `hello` (`.html`): photographs on one side, the letter on the other. Visitors tuck the
   photographs they like into the letter.
 - `portfolio.html`: one full-window cover per shoot, dissolving from one to the next (`covers.js`).
-- `hannah-nick`, `allie-gabby`, `graduation` and `rockies` (`.html`): a whole shoot each, walked
+- `hannah-nick`, `allie-gabby`, `graduation` and `street-photographs` (`.html`): a whole shoot each, walked
   sideways on a wide window and scrolled down on a phone (`walk.js`). `shoot.css` styles these pages.
 - `city.js`: the skyline. `img/lights.webp` and `img/lights-tall.webp` hold the windows where the
   photograph has them, building by building, and when each one comes on.

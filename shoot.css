@@ -72,5 +72,5 @@
   .write { display: block; margin: 0 var(--gut) 12vw; font-size: 40vw; }
   .next { height: 82svh; }
 }
-@media (max-aspect-ratio: 4/5) { .cover img, .opening img, .next img { object-position: var(--at-tall); } }
+@media (max-aspect-ratio: 4/5) { .right-tall h2, .right-tall h1, .right-tall span { left: auto; right: var(--gut); } .cover img, .opening img, .next img { object-position: var(--at-tall); } }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
